@@ -9,15 +9,16 @@
   
 -  Reach me at: tusharsingh.2002.1august@gmail.com
 
-## 🛠️ Skills
+##  Skills
 - Python (Pandas, Numpy, Matplotlib, Seaborn)
 - Data Cleaning & Analysis
+- SQL
 - Excel
-- Basic SQL
 
-## 📂 Featured Projects
-- **Case Study 01** – Data cleaning & visualization  
-- **Numpy Practice** – Array operations  
-- **Pandas Analysis** – Aggregations, groupby, missing values  
+## Projects / Case_study
+
+- **Credi_card_transaction** – Data cleaning, Identify high-risk transaction & visualization
+- 
+- **Share_Market** – Analysis indicators you used (SMA, RSI, MACD, Daily Returns, Volatility).
 
 
