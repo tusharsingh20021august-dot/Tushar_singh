@@ -4,12 +4,13 @@
 
 ###  Data Analyst | Python | Pandas | Numpy | SQL | Machine Learning (Beginner)
 
--  I’m currently working on Python and data analysis projects
+-  I’m currently working on Python and Machine Learning projects
 -  Learning Pandas, Numpy, Matplotlib, and real-world case studies
   
 -  Reach me at: tusharsingh.2002.1august@gmail.com
 
 ##  Skills
+- Machine Learning
 - Python (Pandas, Numpy, Matplotlib, Seaborn)
 - Data Cleaning & Analysis
 - SQL
