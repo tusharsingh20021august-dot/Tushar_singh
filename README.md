@@ -11,6 +11,7 @@
 
 ##  Skills
 - Machine Learning
+- Exploratory Data Analysis (EDA) 
 - Python (Pandas, Numpy, Matplotlib, Seaborn)
 - Data Cleaning & Analysis
 - SQL
