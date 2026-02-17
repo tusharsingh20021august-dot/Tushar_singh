@@ -20,7 +20,7 @@
 ## Projects / Case_study
 
 - **Credi_card_transaction** – Data cleaning, Identify high-risk transaction & visualization
-- 
+- **Sales_analysis** - data cleaning, visualizations,  goal is to identify sales trends, high-performing products, track revenue growth, and improve decision-making using data-driven insights 
 - **Share_Market** – Analysis indicators you used (SMA, RSI, MACD, Daily Returns, Volatility).
 
 
